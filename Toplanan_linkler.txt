@@ -1,26 +1,57 @@
 vless://00000000-0000-0000-0000-000000000000@1.1.1.1:443?encryption=none&security=none&type=tcp#🇺🇸 United States • Google
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpzRlhOTV9SVkZFVm5wZ0lvQ3Y3aU5n@24.199.115.118:302#🇬🇧 United Kingdom • Cloudflare
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpzRlhOTV9SVkZFVm5wZ0lvQ3Y3aU5n@24.199.115.118:301#🇩🇪 Germany • WiFiWarden
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpzRlhOTV9SVkZFVm5wZ0lvQ3Y3aU5n@24.199.115.118:301#🇫🇷 France • Claude
-hysteria2://wGCo-ey1KrjnhwO49HEdEA@24.199.115.118:123?security=tls&insecure=0&pinSHA256=B8534596AEC7280260B503D6160663713E3B563ADA203795A9C04C78E1FC8419&sni=www.google.com#🇯🇵 Japan • Fastly
-hysteria2://wGCo-ey1KrjnhwO49HEdEA@24.199.115.118:123?security=tls&insecure=0&pinSHA256=B8534596AEC7280260B503D6160663713E3B563ADA203795A9C04C78E1FC8419&sni=www.google.com#🇹🇷 Turkey • AWS
-hysteria2://wGCo-ey1KrjnhwO49HEdEA@24.199.115.118:123?security=tls&insecure=0&pinSHA256=B8534596AEC7280260B503D6160663713E3B563ADA203795A9C04C78E1FC8419&sni=www.google.com#🇮🇹 Italy • Azure
-vless://72c35867-7ed6-487f-904c-9e07597e0f20@copilot.microsoft.com:443?security=tls&type=ws&headerType=&path=%2Fs&host=2.mxhammet.online&sni=2.mxhammet.online&fp=chrome&alpn=http%2F1.1&fragment=1-1%2C1-0%2Ctlshello#🇪🇸 Spain • Oracle
-vless://72c35867-7ed6-487f-904c-9e07597e0f20@copilot.microsoft.com:443?security=tls&type=ws&headerType=&path=%2Fs&host=1.mxhammet.online&sni=1.mxhammet.online&fp=chrome&alpn=http%2F1.1&fragment=1-1%2C1-0%2Ctlshello#🇨🇦 Canada • DigitalOcean
-vless://72c35867-7ed6-487f-904c-9e07597e0f20@8.6.112.0:443?security=tls&type=ws&headerType=&path=%2Fs%3Fed%3D2048&host=2.mxhammet.online&sni=2.mxhammet.online&fp=chrome&alpn=http%2F1.1&fragment=1-1%2C1-0%2Ctlshello#🇦🇺 Australia • Akamai
-vless://72c35867-7ed6-487f-904c-9e07597e0f20@8.6.112.0:443?security=tls&type=ws&headerType=&path=%2Fs%3Fed%3D2048&host=1.mxhammet.online&sni=1.mxhammet.online&fp=chrome&alpn=http%2F1.1&fragment=1-1%2C1-0%2Ctlshello#🇳🇱 Netherlands • CloudFront
-hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:21?sni=fin3.zazadayy.online&fp=chrome#🇨🇭 Switzerland • Proton
-hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:777?sni=fin1.zazadayy.online&fp=chrome#🇸🇪 Sweden • Google Cloud
-hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:23?sni=fin5.zazadayy.online&fp=chrome#🇳🇴 Norway • Microsoft
-hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:888?sni=fin4.zazadayy.online&fp=chrome#🇫🇮 Finland • Apple
-vless://3beb23dd-3a50-406c-9474-8640d6b2bf3c@copilot.microsoft.com:443?path=%2F&security=tls&fragment=1,0-1,tlshello,100-200&encryption=none&echfq=none&host=shsh.cdzdkejs.online&fp=firefox&allowinsecure=0&type=ws&sni=shsh.cdzdkejs.online#🇰🇷 South Korea • Samsung Cloud
-vless://3beb23dd-3a50-406c-9474-8640d6b2bf3c@copilot.microsoft.com:443?path=%2F&security=tls&fragment=1,0-1,tlshello,100-200&encryption=none&echfq=none&host=sh4.cdzdkejs.online&fp=firefox&allowinsecure=0&type=ws&sni=sh4.cdzdkejs.online#🇸🇬 Singapore • Tencent Cloud
-vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇦🇪 United Arab Emirates • Alibaba Cloud
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&sni=natakeh743.lkfnvflknsdn.com&fp=firefox&flow=xtls-rprx-vision&pbk=4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc&sid=e6accea441fd1d07&encryption=none#🇧🇷 Brazil • Meta
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvOVA5Rm1zb3NORkszUEVvWXRLVVBFVHhzMmowd3JmQg@157.22.210.241:1080#🇲🇽 Mexico • GitHub
-vless://318d9cc0-248f-4f44-b79a-1ba4fda95c08@185.231.204.70:443?type=tcp&security=reality&sni=www.aegon.com&fp=firefox&flow=xtls-rprx-vision&pbk=esH80_84Bccc0dulU0nNn5nDlkkRUt9xy7U5op-Gdhc&sid=cf71aa27e0f1b941&encryption=none#🇮🇳 India • Gemini
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#🇨🇳 China • Baidu
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dk0ybDVXQ0x2VDJMTjZHU240Ni1n@177.3.204.156:302#🇬🇧 United Kingdom • Cloudflare
+vless://65a052a7-326c-4ae0-869b-0dac4ad6eae4@104.16.240.123:443?security=tls&type=xhttp&headerType=&path=%2F&host=g1.tazenew.ru&sni=g1.tazenew.ru&fp=chrome&alpn=h3#🇩🇪 Germany • WiFiWarden
+vless://65a052a7-326c-4ae0-869b-0dac4ad6eae4@104.16.240.99:443?security=tls&type=xhttp&headerType=&path=%2F&host=g1.tazenew.ru&sni=g1.tazenew.ru&fp=chrome&alpn=h3#🇫🇷 France • Claude
+vless://65a052a7-326c-4ae0-869b-0dac4ad6eae4@151.101.3.6:443?security=tls&type=xhttp&headerType=&path=%2F&host=g1.global.ssl.fastly.net&sni=apps.apple.com&fp=chrome&alpn=h3#🇯🇵 Japan • Fastly
+vless://65a052a7-326c-4ae0-869b-0dac4ad6eae4@151.101.3.6:443?security=tls&type=xhttp&headerType=&path=%2F&host=g1.global.ssl.fastly.net&sni=apps.apple.com&fp=chrome&alpn=h3#🇹🇷 Turkey • AWS
+vless://65a052a7-326c-4ae0-869b-0dac4ad6eae4@151.101.3.6:443?security=tls&type=xhttp&headerType=&path=%2F&host=g1.global.ssl.fastly.net&sni=apps.apple.com&fp=firefox&alpn=h3#🇮🇹 Italy • Azure
+vless://65a052a7-326c-4ae0-869b-0dac4ad6eae4@151.101.3.6:443?security=tls&type=xhttp&headerType=&path=%2F&host=g1.global.ssl.fastly.net&sni=apps.apple.com&fp=chrome&alpn=h3#🇪🇸 Spain • Oracle
+hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:12242?sni=tinny1.echoesofaforgottenwinterstorm.fun#🇨🇦 Canada • DigitalOcean
+hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:666?sni=tinny2.echoesofaforgottenwinterstorm.fun#🇦🇺 Australia • Akamai
+hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:666?sni=tinny2.echoesofaforgottenwinterstorm.fun#🇳🇱 Netherlands • CloudFront
+hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:12242?sni=tinny1.echoesofaforgottenwinterstorm.fun#🇨🇭 Switzerland • Proton
+vless://9f749472-c636-4c5a-af51-7f8feefaac81@104.16.12.3:2053?type=ws&security=tls&sni=ws.dhafhdtjdti.site&allowInsecure=1&encryption=none#🇸🇪 Sweden • Google Cloud
+vless://9f749472-c636-4c5a-af51-7f8feefaac81@104.16.13.3:2053?type=ws&security=tls&sni=ws.dhafhdtjdti.site&fp=chrome&path=%2F&allowInsecure=1&encryption=none#🇳🇴 Norway • Microsoft
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.158:5555#🇫🇮 Finland • Apple
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpLTW0ybmgwZlpRQ3pFVnZWY3Y0VlFGMDlqdjRYRGJUTg@157.22.210.241:1080#🇰🇷 South Korea • Samsung Cloud
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.84:5555#🇸🇬 Singapore • Tencent Cloud
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpFWFJXdHFvZXFFTmkzVFZVLV9uU0wtVWlFNnZ3OE9rdg@45.15.186.236:1080#🇦🇪 United Arab Emirates • Alibaba Cloud
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpFWFJXdHFvZXFFTmkzVFZVLV9uU0wtVWlFNnZ3OE9rdg@157.22.213.159:1080#🇧🇷 Brazil • Meta
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇲🇽 Mexico • GitHub
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇮🇳 India • Gemini
+vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&sni=natakeh743.lkfnvflknsdn.com&fp=firefox&flow=xtls-rprx-vision&pbk=4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc&sid=e6accea441fd1d07&encryption=none#🇨🇳 China • Baidu
 vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇵🇹 Portugal • OVHcloud
-vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇦🇹 Austria • Hetzner
+vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&sni=natakeh743.lkfnvflknsdn.com&fp=firefox&flow=xtls-rprx-vision&pbk=4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc&sid=e6accea441fd1d07&encryption=none#🇦🇹 Austria • Hetzner
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&sni=natakeh743.lkfnvflknsdn.com&fp=firefox&flow=xtls-rprx-vision&pbk=4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc&sid=e6accea441fd1d07&encryption=none#🇧🇪 Belgium • Vercel
-vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇩🇰 Denmark • Netlify
+vless://318d9cc0-248f-4f44-b79a-1ba4fda95c08@185.231.204.70:443?type=tcp&security=reality&sni=www.aegon.com&fp=firefox&flow=xtls-rprx-vision&pbk=esH80_84Bccc0dulU0nNn5nDlkkRUt9xy7U5op-Gdhc&sid=cf71aa27e0f1b941&encryption=none#🇩🇰 Denmark • Netlify
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇵🇱 Poland • Railway
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇮🇪 Ireland • Fly.io
+vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&sni=natakeh743.lkfnvflknsdn.com&fp=firefox&flow=xtls-rprx-vision&pbk=4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc&sid=e6accea441fd1d07&encryption=none#🇬🇷 Greece • Discord
+vless://318d9cc0-248f-4f44-b79a-1ba4fda95c08@185.231.204.70:443?type=tcp&security=reality&sni=www.aegon.com&fp=firefox&flow=xtls-rprx-vision&pbk=esH80_84Bccc0dulU0nNn5nDlkkRUt9xy7U5op-Gdhc&sid=cf71aa27e0f1b941&encryption=none#🇨🇿 Czechia • Telegram
+vless://87bd811a-09d0-4eb8-a391-2d3b739ab4c3@89.167.80.209:443?type=tcp&security=tls&sni=edge-test-01.arrowinout.com&allowInsecure=1&encryption=none#🇭🇺 Hungary • Reddit
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJOVAzUHFHdklBU0o5VUJvNHFmTzZ6TXNPSkJVSnp6MA@45.15.146.40:1080#🇷🇴 Romania • Spotify
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@204.174.100.19:1052#🇧🇬 Bulgaria • Netflix
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1OVhSNXktN1J1Nks3UUwzMXQ0akFMWG96VS1MdVZRYQ@194.113.34.56:1081#🇭🇷 Croatia • YouTube
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@161.22.41.38:8009#🇷🇸 Serbia • TikTok
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@204.174.100.19:1032#🇺🇦 Ukraine • WhatsApp
+vless://87bd811a-09d0-4eb8-a391-2d3b739ab4c3@89.167.80.209:443?type=tcp&security=tls&sni=edge-test-01.arrowinout.com&allowInsecure=1&encryption=none#🇷🇺 Russia • Yandex
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJOVAzUHFHdklBU0o5VUJvNHFmTzZ6TXNPSkJVSnp6MA@45.15.146.40:1080#🇮🇱 Israel • Wix
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@204.174.100.19:1052#🇸🇦 Saudi Arabia • STC Cloud
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1OVhSNXktN1J1Nks3UUwzMXQ0akFMWG96VS1MdVZRYQ@194.113.34.56:1081#🇶🇦 Qatar • Ooredoo Cloud
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@161.22.41.38:8009#🇪🇬 Egypt • Vodafone
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@204.174.100.19:1032#🇿🇦 South Africa • MTN
+vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&sni=natakeh743.lkfnvflknsdn.com&fp=firefox&flow=xtls-rprx-vision&pbk=4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc&sid=e6accea441fd1d07&encryption=none#🇹🇭 Thailand • LINE
+vless://318d9cc0-248f-4f44-b79a-1ba4fda95c08@185.231.204.70:443?type=tcp&security=reality&sni=www.aegon.com&fp=firefox&flow=xtls-rprx-vision&pbk=esH80_84Bccc0dulU0nNn5nDlkkRUt9xy7U5op-Gdhc&sid=cf71aa27e0f1b941&encryption=none#🇻🇳 Vietnam • Zalo Cloud
+vless://89be587f-0e93-4c67-822e-98ad0a56c29e@103.119.15.175:443?type=tcp&security=reality&sni=www.amazon.com&fp=chrome&flow=xtls-rprx-vision&pbk=vQgrNIQTmbTIqtauDixzp2ePvd-aK_zlTctIDRPk3wQ&sid=ce90a4459f024897&encryption=none#🇮🇩 Indonesia • Gojek
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇲🇾 Malaysia • Grab
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#🇵🇭 Philippines • Globe
+vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&sni=natakeh743.lkfnvflknsdn.com&fp=firefox&flow=xtls-rprx-vision&pbk=4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc&sid=e6accea441fd1d07&encryption=none#🇳🇿 New Zealand • Spark
+vless://318d9cc0-248f-4f44-b79a-1ba4fda95c08@185.231.204.70:443?type=tcp&security=reality&sni=www.aegon.com&fp=firefox&flow=xtls-rprx-vision&pbk=esH80_84Bccc0dulU0nNn5nDlkkRUt9xy7U5op-Gdhc&sid=cf71aa27e0f1b941&encryption=none#🇦🇷 Argentina • Mercado Libre
+vless://87bd811a-09d0-4eb8-a391-2d3b739ab4c3@89.167.80.209:443?type=tcp&security=tls&sni=edge-test-01.arrowinout.com&allowInsecure=1&encryption=none#🇨🇱 Chile • Entel
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJOVAzUHFHdklBU0o5VUJvNHFmTzZ6TXNPSkJVSnp6MA@45.15.146.40:1080#🇨🇴 Colombia • Claro
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@204.174.100.19:1052#🇵🇪 Peru • Movistar
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1OVhSNXktN1J1Nks3UUwzMXQ0akFMWG96VS1MdVZRYQ@194.113.34.56:1081#🇵🇰 Pakistan • Nayatel
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@161.22.41.38:8009#🇧🇩 Bangladesh • Grameenphone
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@204.174.100.19:1032#🇮🇷 Iran • ArvanCloud
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3cGVENHhlLUNYaG0tWVBCTVlvaDJITmx0RFp0VVhiUg@45.15.161.73:1080#🇮🇶 Iraq • Asiacell
+vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.94:443?type=tcp&security=reality&sni=static.craveo.buzz&fp=firefox&flow=xtls-rprx-vision&pbk=BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA&sid=48a9bac65754a80d&encryption=none#🇯🇴 Jordan • Zain
