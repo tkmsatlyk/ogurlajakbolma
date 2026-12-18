@@ -10,20 +10,27 @@ hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:666?sni=tinny2.echoeso
 hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:666?sni=tinny2.echoesofaforgottenwinterstorm.fun#🇦🇺 Australia • Akamai
 hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:12242?sni=tinny1.echoesofaforgottenwinterstorm.fun#🇳🇱 Netherlands • CloudFront
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.221.193:19999#🇨🇭 Switzerland • Proton
-vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?type=xhttp&security=tls&sni=pl1.efv.me&fp=firefox&host=pl1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&allowInsecure=1&encryption=none#🇸🇪 Sweden • Google Cloud
-vless://d64cd1db-0720-4139-b366-ad6803ae53e3@35.212.159.236:59098?type=tcp&security=reality&sni=www.tesla.com&fp=firefox&pbk=4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4&sid=c7f3a060&encryption=none#🇳🇴 Norway • Microsoft
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.130:19999#🇫🇮 Finland • Apple
-vless://32691082-c20d-4bfa-bba9-e967d28c0614@172.64.146.117:443?type=ws&security=tls&sni=vips.zonexbest.xyz&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&host=vips.zonexbest.xyz&path=%2F&allowInsecure=1&encryption=none#🇰🇷 South Korea • Samsung Cloud
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.221.193:19999#🇸🇬 Singapore • Tencent Cloud
-vless://cd4d6821-8096-4f63-b853-9e587d72dadc@79.182.72.72:443?type=tcp&security=reality&sni=05e8cdt.us17.tidalnest.shop&fp=firefox&pbk=tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk&sid=3dcc6404ece5a71c&encryption=none#🇦🇪 United Arab Emirates • Alibaba Cloud
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.221.193:19999#🇸🇪 Sweden • Google Cloud
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇳🇴 Norway • Microsoft
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?type=xhttp&security=tls&sni=pl1.efv.me&fp=firefox&host=pl1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&allowInsecure=1&encryption=none#🇫🇮 Finland • Apple
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇰🇷 South Korea • Samsung Cloud
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#🇸🇬 Singapore • Tencent Cloud
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ogbudcl.physics.rest:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇦🇪 United Arab Emirates • Alibaba Cloud
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.221.193:19999#🇧🇷 Brazil • Meta
-vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇲🇽 Mexico • GitHub
-vless://1a036eba-330b-4a64-adca-d0f3480877b0@172.64.185.78:443?type=ws&security=tls&sni=vips.zonexbest.xyz&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&host=vips.zonexbest.xyz&path=%2F&allowInsecure=1&encryption=none#🇮🇳 India • Gemini
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hs/Cfh7EgQFRVUktNRU5fU0VSVkVSICMxMSIsICJhZGQiOiAiNDUuMTUuMTY3LjgzIiwgInBvcnQiOiAiNjYwIiwgImlkIjogIjZiZjY5Mjk4LTE2MDYtNDE0Mi1iNDhjLTA4MjM0YzYyYzIyMyIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAiIiwgInNuaSI6ICIifQ==#🇨🇳 China • Baidu
-vless://9d8bab78-bd7d-44e9-a5c4-75a71a6d5826@speedtest.velaroorts.ir:443?type=xhttp&security=tls&sni=speedtest.velaroorts.ir&fp=firefox&alpn=h2&host=speedtest.velaroorts.ir&path=%2Ftulip&mode=stream-one&allowInsecure=1&encryption=none#🇵🇹 Portugal • OVHcloud
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHSWV5bE10MHYtNkY2UjBKSGdzQmZSd2tSZmwxUEoyTA@45.145.59.214:1080#🇦🇹 Austria • Hetzner
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hs/Cfh7EgQFRVUktNRU5fU0VSVkVSICMxNCIsICJhZGQiOiAiNDUuMTUuMTY3LjgzIiwgInBvcnQiOiAiNjYwIiwgImlkIjogIjA0NTY3MWUzLWY3MDAtNDA4OS1iOGFmLTdkMjI4ODlmYzY1MCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAiIiwgInNuaSI6ICIifQ==#🇧🇪 Belgium • Vercel
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.130:19999#🇩🇰 Denmark • Netlify
-vless://32691082-c20d-4bfa-bba9-e967d28c0614@172.67.142.10:443?type=ws&security=tls&sni=vips.zonexbest.xyz&fp=chrome&alpn=h3&host=vips.zonexbest.xyz&path=%2F&allowInsecure=1&encryption=none#🇵🇱 Poland • Railway
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwTTRTZkd2UVBGU2NONFltVkE1Q1ZpVDB1R2hyS3NRUw@193.149.176.171:4500#🇮🇪 Ireland • Fly.io
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkWWVwSDdTZ0FfRmZFclAwM3RxbnZfdl9Ya0Njc1VWRA@45.145.59.228:1080#🇬🇷 Greece • Discord
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.221.193:19999#🇲🇽 Mexico • GitHub
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.98:19999#🇮🇳 India • Gemini
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#🇨🇳 China • Baidu
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ogbudcl.physics.rest:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇵🇹 Portugal • OVHcloud
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?type=xhttp&security=tls&sni=pl1.efv.me&fp=firefox&host=pl1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&allowInsecure=1&encryption=none#🇦🇹 Austria • Hetzner
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇧🇪 Belgium • Vercel
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.221.193:19999#🇩🇰 Denmark • Netlify
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.98:19999#🇵🇱 Poland • Railway
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#🇮🇪 Ireland • Fly.io
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?type=xhttp&security=tls&sni=pl1.efv.me&fp=firefox&host=pl1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&allowInsecure=1&encryption=none#🇬🇷 Greece • Discord
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ogbudcl.physics.rest:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇨🇿 Czechia • Telegram
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇭🇺 Hungary • Reddit
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.150.221.193:19999#🇷🇴 Romania • Spotify
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?type=xhttp&security=tls&sni=pl1.efv.me&fp=firefox&host=pl1.efv.me&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one&allowInsecure=1&encryption=none#🇧🇬 Bulgaria • Netflix
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#🇭🇷 Croatia • YouTube
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ogbudcl.physics.rest:443?type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&flow=xtls-rprx-vision&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none#🇷🇸 Serbia • TikTok
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.17.98:19999#🇺🇦 Ukraine • WhatsApp
