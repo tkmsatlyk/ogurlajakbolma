@@ -9,15 +9,19 @@ hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:12242?sni=tinny1.echoe
 hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:666?sni=tinny2.echoesofaforgottenwinterstorm.fun#🇨🇦 Canada • DigitalOcean
 hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:666?sni=tinny2.echoesofaforgottenwinterstorm.fun#🇦🇺 Australia • Akamai
 hysteria2://1N7_6vJFRkNQOcOoXNxPTGsKfWTwpICM@187.7.205.44:12242?sni=tinny1.echoesofaforgottenwinterstorm.fun#🇳🇱 Netherlands • CloudFront
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpzR1BrbEttaHkyRURzNkVuRnUxdXJNRGw1NV92MFg2dQ@45.88.177.126:1080#🇨🇭 Switzerland • Proton
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@52.84.150.59:443?type=xhttp&security=tls&sni=uk.marzex-server.sbs&fp=chrome&alpn=h3&host=uk.marzex-server.sbs&path=%2F&mode=packet-up&allowInsecure=1&encryption=none#🇨🇭 Switzerland • Proton
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@79.182.72.14:443?type=tcp&security=reality&sni=db55a1t.ch3.dunmore.icu&fp=firefox&pbk=ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs&sid=ae8143e4b336a2cf&encryption=none#🇸🇪 Sweden • Google Cloud
 vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?type=tcp&security=tls&sni=kz1.yndx-game.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&allowInsecure=1&encryption=none#🇳🇴 Norway • Microsoft
 vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.0.172:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&allowInsecure=1&encryption=none#🇫🇮 Finland • Apple
-vless://f6959776-35ab-4659-8004-68bf80a9bf1a@104.21.34.71:443?type=xhttp&security=tls&sni=m9.marzex.sbs&fp=chrome&alpn=h3&host=m9.marzex.sbs&path=%2Fapi%2Fsync%2Fv3&mode=auto&allowInsecure=1&encryption=none#🇰🇷 South Korea • Samsung Cloud
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGNzlDYTBVRjEwMzlHbXRjR0M5WWx0aUZBNTBJenVLSg@2.56.174.12:1080#🇸🇬 Singapore • Tencent Cloud
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.233:19999#🇦🇪 United Arab Emirates • Alibaba Cloud
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@79.182.72.14:443?type=tcp&security=reality&sni=db55a1t.ch3.dunmore.icu&fp=firefox&pbk=ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs&sid=ae8143e4b336a2cf&encryption=none#🇧🇷 Brazil • Meta
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?type=tcp&security=tls&sni=kz1.yndx-game.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&allowInsecure=1&encryption=none#🇲🇽 Mexico • GitHub
-vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.0.172:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&allowInsecure=1&encryption=none#🇮🇳 India • Gemini
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.13:19999#🇨🇳 China • Baidu
-vless://cd17e7f3-c47a-4e11-af3b-502ae0ba8e0a@104.21.67.3:443?type=xhttp&security=tls&sni=cf-marzex-tr.marzex-server.sbs&fp=chrome&alpn=h3&host=cf-marzex-tr.marzex-server.sbs&path=%2F&mode=packet-up&allowInsecure=1&encryption=none#🇵🇹 Portugal • OVHcloud
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hq/Cfh64gQFRVUktNRU5fU0VSVkVSICM1IiwgImFkZCI6ICIyLjU2LjE3OS44NiIsICJwb3J0IjogIjY2MCIsICJpZCI6ICIxMjVjMTNmZi0yOTgxLTQ2NGYtODRmZS01NmYwNzdjMmFmYmMiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIiIsICJzbmkiOiAiIn0=#🇰🇷 South Korea • Samsung Cloud
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4VGNjeHQ3NEE2Rmd3cjZBYXZBbTk1ZkpVWWdrMXlDeA@2.56.179.86:1080#🇸🇬 Singapore • Tencent Cloud
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@79.182.72.14:443?type=tcp&security=reality&sni=db55a1t.ch3.dunmore.icu&fp=firefox&pbk=ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs&sid=ae8143e4b336a2cf&encryption=none#🇦🇪 United Arab Emirates • Alibaba Cloud
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?type=tcp&security=tls&sni=kz1.yndx-game.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&allowInsecure=1&encryption=none#🇧🇷 Brazil • Meta
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.0.172:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&allowInsecure=1&encryption=none#🇲🇽 Mexico • GitHub
+vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@52.84.150.59:443?type=xhttp&security=tls&sni=uk.marzex-server.sbs&fp=chrome&alpn=h3&host=uk.marzex-server.sbs&path=%2F&mode=packet-up&allowInsecure=1&encryption=none#🇮🇳 India • Gemini
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@79.182.72.14:443?type=tcp&security=reality&sni=db55a1t.ch3.dunmore.icu&fp=firefox&pbk=ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs&sid=ae8143e4b336a2cf&encryption=none#🇨🇳 China • Baidu
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?type=tcp&security=tls&sni=kz1.yndx-game.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&allowInsecure=1&encryption=none#🇵🇹 Portugal • OVHcloud
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.0.172:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&allowInsecure=1&encryption=none#🇦🇹 Austria • Hetzner
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@79.182.72.14:443?type=tcp&security=reality&sni=db55a1t.ch3.dunmore.icu&fp=firefox&pbk=ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs&sid=ae8143e4b336a2cf&encryption=none#🇧🇪 Belgium • Vercel
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?type=tcp&security=tls&sni=kz1.yndx-game.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&allowInsecure=1&encryption=none#🇩🇰 Denmark • Netlify
+vless://f6959776-35ab-4659-8004-68bf80a9bf1a@104.21.34.71:443?type=xhttp&security=tls&sni=m9.marzex.sbs&fp=chrome&alpn=h3&host=m9.marzex.sbs&path=%2Fapi%2Fsync%2Fv3&mode=auto&allowInsecure=1&encryption=none#🇵🇱 Poland • Railway
